@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <button onclick="alert('hello world')">click me!</button>
+    <button onclick="console.log('hello console')">click me!</button>
+    <button onclick="console.info('hello console')">click me!</button>
+    <button onclick="console.warn('hello console')">click me!</button>
+    <hr>
+    <button oncontextmenu="s()">call the function</button>
+
+    <script src="./js/script.js"></script>
+    <script>
+      // 02 data types
+
+      // var a = "abra ka dabra"
+      // console.log(a, typeof(a) )
+
+      // var b = 12;
+      // console.log(b, typeof b )
+
+      // var c = true;
+      // console.log(c, typeof c )
+
+      // var d = [];
+      // console.log(d, typeof d )
+
+      // var e = {};
+      // console.log(e, typeof e )
+
+      // var f = undefined;
+      // console.log(f, typeof f )
+
+      // var g = Symbol();
+      // console.log(g, typeof g )
+
+      // var h = BigInt(43489);
+      // console.log(h,typeof h )
+
+      // var i = null;
+      // console.log(i, typeof i)
+
+      // 03 data types with respact to ds and oops:
+
+      // i - primitive data type : string,number,booilyan,undefined
+      // ii - non-primitive data type : functions, arrays, objects
+
+      // 04 primitive data types string number
+
+      // var a = "hello "
+      // var b = "world"
+      // console.log(a + b)
+      // var c = 45;
+      // console.log(a + b + c)
+
+      //  c += 45; // c = c + 45
+      //  console.log("c ",c)
+      // var d = c + 10;
+      // console.log("d ",d)
+
+      // var a = !!"hello";
+      // console.log(a)
+
+      // var a = 4 * (5- 2)*2;
+      // console.log(a)
+
+      // 05 prompt
+
+      // var input = prompt("enter the value")
+      // input = parseInt(input)
+
+      // input = parseFloat(input)
+
+      // input = Number(input)
+      // console.log(input, typeof input)
+
+      // 06 conditions
+
+      // var a = 10;
+      // var marks = Number(prompt("enter the value a"))
+      // var b = Number(prompt("enter the value b"))
+
+      // if(a == 10){
+      //     console.log("hurrey yah you got this")
+      // }else if(a == 12){
+      //     console.log(" thats my bad oh no")
+      // }else{
+      //     console.log("oh no shit")
+      // }
+
+      // operators and or
+
+      // if(marks >=40  && marks < 50){
+      //     console.log("Grade E")
+      // }else if(marks > 50 && marks <= 60){
+      //     console.log("Grade D")
+      // }else if(marks > 60 && marks <= 70){
+      //     console.log("Grade C")
+      // }else if(marks > 70 && marks <= 80){
+      //     console.log("grade B")
+      // }else if(marks >= 90 && marks <= 100){
+      //     console.log("A+")
+      // }else{
+      //     console.log("out of boundry")
+      // }
+
+    //   var marks = Number(prompt("enter the value "));
+
+    //   switch (marks) {
+    //     case 1:
+    //       console.log("value 1");
+    //       break;
+    //     case 2:
+    //       console.log("value 2");
+    //       break;
+    //     case 3:
+    //       console.log("value 3");
+    //       break;
+    //     default: console.log("value not in cases")
+    //   }
+
+
+    // var gender = prompt("enter the gender ")
+
+    // switch(gender){
+    //     case "male":console.log("gender is male");break;
+    //     case "female":console.log("gender is female");break;
+    //     default: console.log("gender is not male not female")
+    // }
+
+
+    // 07 var let const // hoisting *** 
+
+    // a = 10;
+    // console.log(a);
+    // let a;
+
+    // let b = 5;
+
+    // const c = "abra ka dabra"
+    // c = "ashutosh"
+    // console.log(c)
+
+    // 08 arrays 
+
+    // var arr = ["Lahore","Karachi","Jaranwala","Multan","Queta"]
+
+    // arr[10] = "Peshawar"
+    // arr[0] = "Laore"
+    // arr.push("Faisalabad","Sawat")
+    // arr.pop();
+
+    // arr.pop(arr.push("Faisalabad"))
+    // arr.push(arr.pop(),arr.pop() )
+    // console.log(arr)
+
+    // arr.unshift("Faisalabad","Peshawar")
+    // arr.shift();
+
+    // arr2 = arr.slice(1,4)
+    // console.log(arr2)
+
+    // arr.splice(2,0,"Faisalabad")
+    // console.log(arr)
+
+    // var arr = [1,4,3,2,9,7,5,6]
+    // var arr = [ "a","b","d","c", "f","e"]
+    // arr.sort()
+    // arr.reverse();
+    // arr.sort().reverse();
+    // console.log(arr)
+
+    // 09 uppercase lowercase 
+
+    // let ab = "abrA kA dabrA"
+    // var bc = ab.toLowerCase();
+    // console.log(bc)
+
+    // var ab = "Abra ka DabrA"
+    // var bc = ab.toUpperCase();
+    // console.log(bc)
+
+    // 10 math operations 
+
+    // var m1 = Math.round(19.9323883)
+    // console.log(m1)
+
+    // var m2 = Math.ceil(5.1534433);
+    // console.log(m2)
+
+    // var m3 = Math.floor(5.90909)
+    // console.log(m3)
+
+    // var m4 = Math.random()
+    // console.log(m4)
+
+    // var m5 = Math.round(Math.random() * 10)
+    // console.log(m5)
+
+
+    // get single number from user between 0-10 and compare that number
+    // with math round number if number is same then user will be passed if not 
+    // then user will be failed
+
+    // var a = Number(prompt("enter the value")) ;
+    // var b = Math.round(Math.random()* 10 )
+    // console.log(b)
+
+    // if( a === b){
+    //   console.log("you passed")
+    // }else{
+    //   console.log("you failed")
+    // }
+
+    // var a = prompt("enter you city").toLocaleLowerCase();
+    // var cities = ["faisalabad","lahore","karachi","jaranwala","multan"];
+
+    // if(a=== cities[0] || a=== cities[1] || a === cities[2] || a === cities[3] || a === cities[4] ){
+    //   console.log("your city is clean...")
+    // }else{
+    //   console.log("not clean")
+    // }
+
+
+    // 11 loops
+
+    //--- for loops 
+
+    // for( var i=0;i<=9;i++){
+    //   console.log(i,"Pakistan Zindabad")
+    // }
+
+    // --- while loop
+
+    // var i = 0;
+    // while(i <= 9){
+    //   console.log(i,"Pakistan Zindabad")
+    //   i++
+    // }
+
+    // var done = false;
+    // while(!done){
+    //   console.log("hello world")
+    //   done = true;
+    // }
+
+    // --- do while loop
+
+    // var i = 1;
+    // do{
+    //   console.log(i,"hello world")
+    //   i++
+    // }while(i <= 0)
+
+    //--- for of loop
+
+    // var arr= [1,2,3,4,5,6];
+
+    // for(item of arr){
+    //   console.log(item)
+    // }
+  
+    // for( keys in arr){
+    //   console.log(keys)
+    // }
+
+
+    // 12 function
+
+
+
+
+
+
+
+
+
+
+    </script>
+  </body>
+</html>
