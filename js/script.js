@@ -1,7 +1,7 @@
 // 12 swap numbers  VVIP
 
-var a = 5;
-var b = 10;
+// var a = 5;
+// var b = 10;
 
 // a = a+ b;// 15;
 // b = a -b;// 5
@@ -155,3 +155,159 @@ var b = 10;
 // var ab = (a)=> a
 
 // console.log(ab(33))
+
+
+
+//    [9,5,4,3,2,8] assanding and decsending order.... without using sort
+//    method
+
+
+// var values = [1, 3, 2, 4, 5, 7, 8, 6, 9];
+// function ascending(arr){
+//   var done = false;
+//   while (!done){
+//     done = true;
+//     for( var i = 1; i < arr.length; i++){
+//       if( arr[i-1] < arr[i]  ){
+//         done = false;
+//         [arr[i-1],arr[i]] = [arr[i], arr[i-1]]
+//       }
+//     }
+//   }
+//   console.log(arr)
+// }
+// ascending(values)
+
+// 16 error handling - exception handling 
+
+// console.log(b)
+
+// console.log(a)
+// try {
+//   console.log(b)
+  
+// } catch (error) {
+//   console.log("hello wrold")
+// }
+
+// 17 rest operators 
+
+// var arr1 = [1,2,3,4];
+// var arr2 = [5,6,7,8,9];
+// console.log([...arr1, ...arr2]);
+
+// 18 small & great number 
+
+// var arr = [3,2,5,4];
+
+// var fmin = Math.min.apply(null, arr)
+
+// console.log(fmin)
+
+// arr.splice(arr.indexOf(fmin),1) ;
+// console.log(arr)
+
+// var smin = Math.min.apply(null, arr)
+
+// console.log(smin)
+
+// console.log(smin)
+
+
+// var arr = [1,2,3,5,4];
+
+// var asc = arr.sort()
+
+// var tmin = arr.slice(2,3);
+
+// console.log(tmin);
+
+// 18 rest and spread operators  
+
+// var arr = [3,4];
+// var arr2 = [1,2];
+
+// var arr3 = [...arr, ...arr2]
+
+// console.log(arr3, typeof [...arr,...arr2])
+
+// var max = Math.max(...arr3);
+
+// var d = [...arr3]
+// console.log(d)
+
+
+// console.log(max, typeof max)
+
+// arr3.splice(arr3.indexOf(max),1);
+
+// var max2nd = Math.max(...arr3)
+
+// console.log(max2nd)
+
+// 19 pass by value / pass by reference 
+
+// var a = 10;
+
+// var b = a; // 10
+
+// a = 20;
+// console.log(a, b )
+
+// var arr1 = [];
+
+// var arr2 = arr1;
+
+// arr1[0] = 10;
+
+// console.log(arr1, arr2 )
+
+// 20 shallow copy / deep copy 
+
+// var arr1 = [1,2,[3]];
+
+// var arr2 = arr1; // Pass by reference
+
+// var arr2 = [...arr1] // pass by value
+// var arr2 = Array.from(arr1) // pass by value
+
+// var arr2 = JSON.parse(JSON.stringify(arr1))
+
+// arr1[0] = 10;
+// arr1[2][0] = 30
+
+// console.log(arr1,arr2)
+
+// var obj1 = {
+//     name:"afsana",
+//     age: 50,
+//     skills:{html: "intermediate", css:"basic"}
+// }
+
+// var obj2 = obj1;
+// var obj2 = {...obj1}
+// var obj2 = Object.assign({},obj1)
+
+// var obj2 = JSON.parse(JSON.stringify(obj1))
+
+// obj1.age = 23;
+// obj1.skills.css = "advance"
+
+// console.log(obj1, obj2)
+
+
+var arr1 = ["a","b",{html:"abc",css:"advance",reactjs:["basic","intermediate","advance"]},"d"]
+
+// change the value of basic which is in reactjs array startup
+
+var obj1 = {
+    name:"atif",
+    age: 20,
+    Skills:["html","css","javascript","reactjs"]
+}
+
+// add skill of nodejs in skill key;
+
+
+
+
